@@ -1,6 +1,6 @@
 # diario-watch-action
 
-[![Testes](https://github.com/pefalne/diario-watch-action/actions/workflows/test.yml/badge.svg)](https://github.com/pefalne/diario-watch-action/actions/workflows/test.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/pefalne/diario-watch-action/ci.yml?branch=main&label=CI)](https://github.com/pefalne/diario-watch-action/actions/workflows/ci.yml) [![CodeQL](https://img.shields.io/github/actions/workflow/status/pefalne/diario-watch-action/codeql.yml?branch=main&label=CodeQL)](https://github.com/pefalne/diario-watch-action/actions/workflows/codeql.yml)
 
 GitHub Action que consulta a API pública do [Querido Diário](https://queridodiario.org.br) (Open Knowledge Brasil) e avisa quando palavras-chave aparecem nos diários oficiais de municípios brasileiros.
 
