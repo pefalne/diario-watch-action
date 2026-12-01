@@ -1,0 +1,5 @@
+node_modules/
+.diario-watch/
+.DS_Store
+*.log
+.env
