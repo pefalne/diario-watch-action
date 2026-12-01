@@ -1,0 +1,47 @@
+name: 'Diário Watch: diários oficiais'
+description: 'Avisa quando palavras-chave aparecem nos diários oficiais de municípios, usando a API pública do Querido Diário.'
+author: 'Pedro Francisco Alves Neto'
+branding:
+  icon: 'search'
+  color: 'blue'
+
+inputs:
+  termos:
+    description: 'Termos a procurar, separados por vírgula (cada termo é buscado como expressão exata). Ex.: "licitação, pregão eletrônico".'
+    required: true
+  municipios:
+    description: 'Códigos IBGE de 7 dígitos, separados por vírgula. Ex.: "2604106" (Caruaru/PE). Vazio = todos os municípios cobertos pelo Querido Diário.'
+    required: false
+    default: ''
+  dias:
+    description: 'Quantos dias para trás buscar, contando a partir de hoje (fuso de Brasília). 1 = ontem e hoje.'
+    required: false
+    default: '1'
+  estado-arquivo:
+    description: 'Arquivo JSON que guarda o que já foi avisado (relativo ao workspace).'
+    required: false
+    default: '.diario-watch/vistos.json'
+  formato:
+    description: 'Formato da saída "relatorio": markdown ou json. O resumo da execução é sempre em markdown.'
+    required: false
+    default: 'markdown'
+  issue:
+    description: 'true para abrir UMA issue no repositório quando houver trechos novos. Precisa de "permissions: issues: write".'
+    required: false
+    default: 'false'
+  token:
+    description: 'Token usado para abrir a issue.'
+    required: false
+    default: ${{ github.token }}
+
+outputs:
+  encontrados:
+    description: 'Quantidade de trechos novos (ainda não avisados).'
+  relatorio:
+    description: 'Relatório dos trechos novos, em markdown ou JSON (conforme "formato").'
+  issue-url:
+    description: 'Endereço da issue aberta (só quando issue = true e houve trechos novos).'
+
+runs:
+  using: 'node20'
+  main: 'src/index.js'

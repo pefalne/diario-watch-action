@@ -1,0 +1,58 @@
+{
+  "_origem": {
+    "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2611606&published_since=2026-10-14&published_until=2026-10-21&querystring=%22preg%C3%A3o+eletr%C3%B4nico%22&excerpt_size=300&number_of_excerpts=3&pre_tags=%5B%5B&post_tags=%5D%5D&size=3&offset=0&sort_by=descending_date",
+    "capturado_em": "2026-12-01T17:38:23.692Z",
+    "status": 200
+  },
+  "total_gazettes": 3,
+  "gazettes": [
+    {
+      "territory_id": "2611606",
+      "date": "2026-10-20",
+      "scraped_at": "2026-10-22T01:42:24.753466",
+      "url": "https://data.queridodiario.ok.org.br/2611606/2026-10-20/b15f266798c6867a3e4649b468d2facaea658f30.pdf",
+      "territory_name": "Recife",
+      "state_code": "PE",
+      "excerpts": [
+        "CNPJ sob o nº 06.132.785/0001-32, na Ata de Registro de Preços n° 036/2025, oriunda \ndo Processo Licitatório n° 003/2025 - GC - SEPLAG - 009 - [[Pregão Eletrônico]] n° 003/2025 - GC - SEPLAG - 009, com fundamento na Lei \nnº 14.133/2021, consoante o art. 13, da Lei Municipal nº 18.663/2019 e Portaria nº 1165",
+        "CREDENCIAMENTO DE FORNECEDORES – SICREF, CONFORME  PRESCREVE O ART. 9º DA LEI MUNICIPAL Nº 17.765/2012.\n \nProcesso Licitatório nº 029/2026 – [[Pregão Eletrônico]] nº 029/2026 – ID nº 116294 - PLATAFORMA LICITAR DIGITAL. Processo SEI      \n33.060360/2026-21. Objeto: Registro de Preços, com validade de 12",
+        "SEPLAG\nGERÊNCIA-GERAL DE LICITAÇÕES\n\nGRUPO DE CONTRATAÇÃO – SEPLAG – 004\n\nAVISO DE REABERTURA DE LICITAÇÃO \nPROCESSO LICITATÓRIO Nº 019/2026 - [[PREGÃO ELETRÔNICO]] Nº 018/2026. ID 110240– GC004 – Objeto: o Registro de Preços \ncom vigência de 12(doze) meses, para contratação de empresa especializada para a"
+      ],
+      "edition": "124",
+      "is_extra_edition": false,
+      "txt_url": "https://data.queridodiario.ok.org.br/2611606/2026-10-20/b15f266798c6867a3e4649b468d2facaea658f30.txt"
+    },
+    {
+      "territory_id": "2611606",
+      "date": "2026-10-17",
+      "scraped_at": "2026-10-18T00:28:39.870655",
+      "url": "https://data.queridodiario.ok.org.br/2611606/2026-10-17/7a626bdf0f5f1e4353e2bc7d2cf5dcac1bb7bb55.pdf",
+      "territory_name": "Recife",
+      "state_code": "PE",
+      "excerpts": [
+        "DO SÉTIMO TERMO ADITIVO AO CONTRATO DE PRESTAÇÃO DE SERVIÇOS Nº 3101.1026/2022, CELEBRADO EM \n01 DE SETEMBRO DE 2022.\nModalidade de Licitação: [[Pregão eletrônico]].\nBase Legal: Art. 57, II, da Lei Federal n° 8.666/1993.\nProcesso de Licitação: Ata de Registro de preços Corporativa – Processo Licitatório nº",
+        "EMPREENDIMENTOS E SERVIÇOS DE MÃO DE OBRA EIRELLI.\nModalidade de Licitação:\t[[Pregão Eletrônico]] nº 008/2022-CPLCC.\nAta de Registro de Preços nº 028/2022, referente ao Processo Licitatório nº 008/2022, na modalidade [[Pregão Eletrônico]] nº \n008/2022-CPLCC.\nBase Legal:\tLeis Federais nº 8.666/1993 e nº 10.520/2002;",
+        "DE JUNHO DE 2023.\nModalidade de Licitação: [[Pregão Eletrônico]].\nBase Legal: Art. 57, II, da Lei Federal nº 8.666/1993\nProcesso de Licitação: Ata de Registro de Preços nº 040/2022, vinculado ao processo licitatório nº 018/2022, na modalidade de \n[[Pregão Eletrônico]] nº 017/2022-CPLCC, na condição de órgão não"
+      ],
+      "edition": "123",
+      "is_extra_edition": false,
+      "txt_url": "https://data.queridodiario.ok.org.br/2611606/2026-10-17/7a626bdf0f5f1e4353e2bc7d2cf5dcac1bb7bb55.txt"
+    },
+    {
+      "territory_id": "2611606",
+      "date": "2026-10-15",
+      "scraped_at": "2026-10-16T02:23:11.627455",
+      "url": "https://data.queridodiario.ok.org.br/2611606/2026-10-15/fcc1ccda24e2c1bc5b6a7e92e66dd1d1c7bbe3ed.pdf",
+      "territory_name": "Recife",
+      "state_code": "PE",
+      "excerpts": [
+        "SETEMBRO DE 2023.\nModalidade de Licitação: [[Pregão Eletrônico]].\nBase Legal: Art. 57, II, da Lei Federal n° 8.666/1993.\nProcesso de Licitação:  Ata de Registro de Preços nº 026/2023-SEPLAGTD, vinculada ao Processo Licitatório nº 006/2023, na \nmodalidade de [[Pregão Eletrônico]] nº 005/2023-CPLCC, na condição de órgão",
+        "PRESTAÇÃO DE SERVIÇOS Nº 3101.4009/2025, CELEBRADO EM \n15 DE OUTUBRO DE 2025.\nModalidade de Licitação: [[Pregão eletrônico]].\nProcesso de Licitação: Processo Licitatório nº 021/2023, na modalidade [[Pregão Eletrônico]] nº 017/2023 – CPLCC.\nContratantes: MUNICÍPIO DO RECIFE/SECRETARIA DE ADMINISTRAÇÃO e a empresa ART-",
+        "OUTUBRO DE 2024.\nModalidade de Licitação: [[Pregão Eletrônico]]\nBase Legal: Art. 57, II, da Lei Federal nº 8.666/1993.\nProcesso de Licitação: Ata de Registro de Preços n.º 048/2023, referente ao Processo Licitatório n.º 008/2023 - CPLCC, na \nmodalidade [[Pregão Eletrônico]] n.º 007/2023 – CPLCC.\nContratantes: O"
+      ],
+      "edition": "122",
+      "is_extra_edition": false,
+      "txt_url": "https://data.queridodiario.ok.org.br/2611606/2026-10-15/fcc1ccda24e2c1bc5b6a7e92e66dd1d1c7bbe3ed.txt"
+    }
+  ]
+}

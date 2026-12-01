@@ -1,0 +1,9 @@
+{
+  "_origem": {
+    "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2604106&published_since=2026-11-24&published_until=2026-12-01&querystring=%22licita%C3%A7%C3%A3o%22&excerpt_size=300&number_of_excerpts=3&pre_tags=%5B%5B&post_tags=%5D%5D&size=100&offset=0&sort_by=descending_date",
+    "capturado_em": "2026-12-01T17:37:52.176Z",
+    "status": 200
+  },
+  "total_gazettes": 0,
+  "gazettes": []
+}
