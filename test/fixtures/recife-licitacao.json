@@ -1,0 +1,58 @@
+{
+  "_origem": {
+    "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2611606&published_since=2026-10-14&published_until=2026-10-21&querystring=%22licita%C3%A7%C3%A3o%22&excerpt_size=300&number_of_excerpts=3&pre_tags=%5B%5B&post_tags=%5D%5D&size=3&offset=0&sort_by=descending_date",
+    "capturado_em": "2026-12-01T17:37:50.924Z",
+    "status": 200
+  },
+  "total_gazettes": 3,
+  "gazettes": [
+    {
+      "territory_id": "2611606",
+      "date": "2026-10-20",
+      "scraped_at": "2026-10-22T01:42:24.753466",
+      "url": "https://data.queridodiario.ok.org.br/2611606/2026-10-20/b15f266798c6867a3e4649b468d2facaea658f30.pdf",
+      "territory_name": "Recife",
+      "state_code": "PE",
+      "excerpts": [
+        "ADMINISTRAÇÃO E LICITAÇÕES\n\nGERÊNCIA GERAL DE LICITAÇÕES\nGRUPO DE CONTRATAÇÃO - SEPLAG-003\nDEMANDANTE: SECRETARIA DE SAÚDE\n\nAVISO DE [[LICITAÇÃO]]\nSÓ PODERÁ PARTICIPAR DESTA [[LICITAÇÃO]] O LICITANTE QUE POSSUIR PRÉVIO CADASTRO NO SISTEMA DE \nCREDENCIAMENTO DE FORNECEDORES – SICREF, CONFORME  PRESCREVE O ART. 9º DA",
+        "Contratação.\n\nSECRETARIA PLANEJAMENTO E GESTÃO – SEPLAG\nGERÊNCIA-GERAL DE LICITAÇÕES\n\nGRUPO DE CONTRATAÇÃO – SEPLAG – 004\n\nAVISO DE REABERTURA DE [[LICITAÇÃO]] \nPROCESSO LICITATÓRIO Nº 019/2026 - PREGÃO ELETRÔNICO Nº 018/2026. ID 110240– GC004 – Objeto: o Registro de Preços \ncom vigência de 12(doze) meses",
+        "combustível, com quilometragem livre, em lote único, para atender às demandas da Secretaria de \nEducação da Prefeitura do Recife. Valor estimado da [[licitação]]: R$ 2.388.023,62 (dois milhões, trezentos e oitenta e oito mil, vinte e três \nreais e sessenta e dois centavos). Data e local de sessão de abertura:"
+      ],
+      "edition": "124",
+      "is_extra_edition": false,
+      "txt_url": "https://data.queridodiario.ok.org.br/2611606/2026-10-20/b15f266798c6867a3e4649b468d2facaea658f30.txt"
+    },
+    {
+      "territory_id": "2611606",
+      "date": "2026-10-17",
+      "scraped_at": "2026-10-18T00:28:39.870655",
+      "url": "https://data.queridodiario.ok.org.br/2611606/2026-10-17/7a626bdf0f5f1e4353e2bc7d2cf5dcac1bb7bb55.pdf",
+      "territory_name": "Recife",
+      "state_code": "PE",
+      "excerpts": [
+        "CONTRATO DE PRESTAÇÃO DE SERVIÇOS Nº 3101.1026/2022, CELEBRADO EM \n01 DE SETEMBRO DE 2022.\nModalidade de [[Licitação]]: Pregão eletrônico.\nBase Legal: Art. 57, II, da Lei Federal n° 8.666/1993.\nProcesso de [[Licitação]]: Ata de Registro de preços Corporativa – Processo Licitatório nº 0127.2020 CCPLE-VII.OE.0101.SAD",
+        "Secretária Municipal de Saúde do Recife\n\nEXTRATO DO QUARTO TERMO ADITIVO AO CONTRATO Nº 4801.4012/2024, CELEBRADO EM 28 DE FEVEREIRO DE 2024.\nProcesso de [[Licitação]]:  Concorrência nº 008/2023-CPLOSE.\nBase Legal: Art. 65, §1º, da Lei Federal nº 8.666/1993\nContratantes: O MUNICÍPIO DO RECIFE/SECRETARIA DE SAÚDE",
+        "nº 1901.1002/2022  que entre si celebram o \nMUNICÍPIO DO RECIFE e Empresa ADSERV EMPREENDIMENTOS E SERVIÇOS DE MÃO DE OBRA EIRELLI.\nModalidade de [[Licitação]]:\tPregão Eletrônico nº 008/2022-CPLCC.\nAta de Registro de Preços nº 028/2022, referente ao Processo Licitatório nº 008/2022, na modalidade Pregão Eletrônico"
+      ],
+      "edition": "123",
+      "is_extra_edition": false,
+      "txt_url": "https://data.queridodiario.ok.org.br/2611606/2026-10-17/7a626bdf0f5f1e4353e2bc7d2cf5dcac1bb7bb55.txt"
+    },
+    {
+      "territory_id": "2611606",
+      "date": "2026-10-15",
+      "scraped_at": "2026-10-16T02:23:11.627455",
+      "url": "https://data.queridodiario.ok.org.br/2611606/2026-10-15/fcc1ccda24e2c1bc5b6a7e92e66dd1d1c7bbe3ed.pdf",
+      "territory_name": "Recife",
+      "state_code": "PE",
+      "excerpts": [
+        "intervenção da Prefeitura do \nRecife e ganhará novos equipamentos \nvoltados ao esporte, lazer, convivência, \nmobilidade e acessibilidade. O edital de \n[[licitação]] para as obras foi publicado no \nDiário Oficial do sábado (10).\n\nOs trabalhos serão executados pela \nSecretaria de Projetos Especiais (Sepe) \ne devem",
+        "CONTRATO DE PRESTAÇÃO DE SERVIÇOS Nº 3101.4002/2023, CELEBRADO EM \n06 DE SETEMBRO DE 2023.\nModalidade de [[Licitação]]: Pregão Eletrônico.\nBase Legal: Art. 57, II, da Lei Federal n° 8.666/1993.\nProcesso de [[Licitação]]:  Ata de Registro de Preços nº 026/2023-SEPLAGTD, vinculada ao Processo Licitatório nº 006/2023,",
+        "PRIMEIRO TERMO ADITIVO AO CONTRATO DE PRESTAÇÃO DE SERVIÇOS Nº 3101.4009/2025, CELEBRADO EM \n15 DE OUTUBRO DE 2025.\nModalidade de [[Licitação]]: Pregão eletrônico.\nProcesso de [[Licitação]]: Processo Licitatório nº 021/2023, na modalidade Pregão Eletrônico nº 017/2023 – CPLCC.\nContratantes: MUNICÍPIO DO RECIFE/SECRETARIA"
+      ],
+      "edition": "122",
+      "is_extra_edition": false,
+      "txt_url": "https://data.queridodiario.ok.org.br/2611606/2026-10-15/fcc1ccda24e2c1bc5b6a7e92e66dd1d1c7bbe3ed.txt"
+    }
+  ]
+}

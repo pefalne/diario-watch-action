@@ -1,0 +1,63 @@
+# Exemplo: copie para .github/workflows/diario.yml no seu repositório.
+name: Diários oficiais
+
+on:
+  schedule:
+    - cron: '0 11 * * *' # todo dia às 8h de Brasília (11:00 UTC)
+  workflow_dispatch: {}
+
+# Opção A (padrão deste exemplo): o arquivo de estado é commitado no repositório.
+permissions:
+  contents: write # para commitar .diario-watch/vistos.json
+  issues: write   # só se usar issue: true
+
+concurrency:
+  group: diario-watch
+  cancel-in-progress: false
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: diario
+        uses: pefalne/diario-watch-action@v1
+        with:
+          termos: 'licitação, pregão eletrônico'
+          municipios: '2604106, 2611606' # Caruaru/PE e Recife/PE
+          dias: '2'
+          issue: 'true'
+
+      - name: Guardar o estado (o que já foi avisado)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .diario-watch/vistos.json
+          git diff --cached --quiet || git commit -m "chore: atualiza estado do diario-watch"
+          git push
+
+      - name: Mostrar quantos trechos novos
+        run: |
+          echo "Trechos novos: ${{ steps.diario.outputs.encontrados }}"
+
+# Opção B: sem commit, usando actions/cache (troque o passo "Guardar o estado" por estes
+# e use "permissions: issues: write" apenas). O cache é imutável: cada execução salva
+# uma chave nova e a próxima restaura a mais recente pelo prefixo. O GitHub apaga
+# caches sem uso há 7 dias, então se o workflow ficar parado o histórico se perde.
+#
+#      - uses: actions/cache/restore@v4
+#        with:
+#          path: .diario-watch
+#          key: diario-watch-${{ github.run_id }}
+#          restore-keys: diario-watch-
+#      - id: diario
+#        uses: pefalne/diario-watch-action@v1
+#        with:
+#          termos: 'licitação'
+#          municipios: '2604106'
+#      - uses: actions/cache/save@v4
+#        if: always()
+#        with:
+#          path: .diario-watch
+#          key: diario-watch-${{ github.run_id }}
